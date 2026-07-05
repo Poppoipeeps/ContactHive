@@ -176,8 +176,8 @@ This project is open-source under the [MIT License](LICENSE).
 
 ## 💡 Maintained By
 
-**Sohan Roy Chowdhury (SRC)**  
+**Prathyush P**  
 B.Tech CSE, IIT (ISM) Dhanbad  
-[LinkedIn](https://www.linkedin.com/in/sohan-roy-chowdhury) • [GitHub](https://github.com/iitiansrc)
+[LinkedIn](https://www.linkedin.com/in/prathyush-p-90b506308/) • [GitHub](https://github.com/Poppoipeeps)
 
 ---
